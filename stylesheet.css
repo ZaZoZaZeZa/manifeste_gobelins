@@ -58,5 +58,23 @@ body {
     width: 100vw;
     height: 1830px;
     background-color: #111;
+}
 
+@media (min-width: 500px) {
+
+.panel1 {
+    height: 1000px;
+}
+
+.pinkband {
+    height: 20px;
+}
+
+.panel2 {
+    height: 2040px;
+}
+
+.panel3 {
+    height: 2400px;
+}
 }
