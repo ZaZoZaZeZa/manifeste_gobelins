@@ -1,14 +1,14 @@
 body {
     background-color: #111;
+    width: 390px;
 }
 
 .header {
-    width: 390px;
+    width: 100vw;
     height: 56px;
     background-color: white;
     display: flex;
     align-items: center;
-    
 }
 
 .gobelins {
@@ -17,15 +17,19 @@ body {
     height: 26px;
 }
 
+.rightheaderelements {
+    width: 100vw;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
 .langue {
-    padding-left: 210px;
     width: 14px;
     height: 18px;
+    padding-right: 16px;
 }
 
 .menu {
-    padding-left: 16px;
-    width: 26px;
-    height: 26px;
+    padding-right: 20px;
 }
-
