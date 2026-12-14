@@ -1,6 +1,11 @@
+@font-face {
+    font-family: poppins;
+    src: url(assets/Poppins-Bold.woff2);
+}
+
 body {
     background-color: #111;
-    width: 390px;
+    width: 100vw;
     margin: 0;
 }
 
@@ -60,7 +65,7 @@ body {
     background-color: #111;
 }
 
-@media (min-width: 500px) {
+@media (min-width: 390px) {
 
 .panel1 {
     height: 1000px;
@@ -77,4 +82,21 @@ body {
 .panel3 {
     height: 2400px;
 }
+}
+
+.ift {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 108px;
+    padding-left: 24px;
+}
+
+.h1 {
+    font-family: poppins;
+    color: #C6F432;
+    font-size: 42px;
+    line-height: 90%;
+    margin: 0;
 }
