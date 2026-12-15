@@ -1,6 +1,11 @@
 @font-face {
-    font-family: poppins;
+    font-family: poppinsbold;
     src: url(assets/Poppins-Bold.woff2);
+}
+
+@font-face {
+    font-family: latolightitalic;
+    src: url(assets/Lato-LightItalic.woff2);
 }
 
 body {
@@ -65,7 +70,7 @@ body {
     background-color: #111;
 }
 
-@media (min-width: 390px) {
+@media (min-width: 640px) {
 
 .panel1 {
     height: 1000px;
@@ -94,9 +99,39 @@ body {
 }
 
 .h1 {
-    font-family: poppins;
+    font-family: poppinsbold;
     color: #C6F432;
     font-size: 42px;
     line-height: 90%;
     margin: 0;
+}
+
+.textbox1 {
+    display: flex;
+    justify-content: center;
+    padding-left: 24px;
+    padding-top: 34.5px;
+    flex-direction: column;
+}
+
+.text1 {
+    font-family: latolightitalic;
+    color: white;
+    font-size: 15px;
+    margin: 0;
+    
+    line-height: 125%;
+}
+
+.images3 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 40px;
+}
+
+.imgbw {
+    width: 342px;
+    height: 139px;
+    padding-bottom: 16px;
 }
