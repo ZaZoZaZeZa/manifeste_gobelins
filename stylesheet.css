@@ -4,8 +4,18 @@
 }
 
 @font-face {
+    font-family: latoregular;
+    src: url(assets/Lato-Regular.woff2);
+}
+
+@font-face {
     font-family: latolightitalic;
     src: url(assets/Lato-LightItalic.woff2);
+}
+
+@font-face {
+    font-family: instrumentserifitalic;
+    src: url(assets/InstrumentSerif-Italic.woff2);
 }
 
 body {
@@ -75,24 +85,7 @@ body {
     background-color: #111;
 }
 
-@media (min-width: 640px) {
 
-.panel1 {
-    height: 1000px;
-}
-
-.pinkband {
-    height: 20px;
-}
-
-.panel2 {
-    height: 2040px;
-}
-
-.panel3 {
-    height: 2400px;
-}
-}
 
 .ift {
     display: flex;
@@ -141,4 +134,109 @@ body {
     height: 139px;
     padding-bottom: 16px;
     filter: grayscale(1);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-clip: content-box;
+}
+
+.imgbw1 {
+    background-image: url(assets/dc24519eadd2e6c89a062da96c86fd6b313219b6.jpg);
+    
+}
+
+.imgbw2 {
+    background-image: url(assets/af7827ae16c15a4b3c1cfa92433b6192fea407b6.jpg);
+    
+}
+
+.imgbw3 {
+    background-image: url(assets/22d958e0c07fd7e21b760207283e13fb09dc70ca.jpg);
+    
+}
+
+.textbox2 {
+    display: flex;
+    justify-content: center;
+}
+
+.text2 {
+    font-family: instrumentserifitalic;
+    font-size: 21px;
+    color: #111;
+    letter-spacing: 6px;
+    margin: 0;
+    padding-top: 56px;
+    line-height: 125%;
+}
+
+.textbox3 {
+    padding-top: 24px;
+    padding-left: 24px;
+}
+
+.text3 {
+    font-family: latoregular;
+    font-size: 20px;
+    color: #111;
+    margin: 0;
+    line-height: 130%;
+}
+
+.highlight1 {
+    background-color: #C6F432;
+}
+
+@media (min-width: 1500px) {
+
+.panel1 {
+    height: 1000px;
+}
+
+.pinkband {
+    height: 20px;
+}
+
+.panel2 {
+    height: 2040px;
+}
+
+.panel3 {
+    height: 2400px;
+}
+
+.ift {
+    padding-left: 80px;
+    padding-top: 154px;
+}
+
+.h1 {
+    font-size: 135px;
+}
+
+.textbox1 {
+    padding-left: 80px;
+    padding-top: 91px;
+}
+
+.text1 {
+    font-size: 48px;
+}
+
+.images3 {
+    flex-direction: row;
+    padding-top: 36px;
+    padding-left: 0;
+    justify-content: center;
+}
+
+.imgbw {
+    width: 434px;
+    height: 176px;
+    padding-bottom: 0;
+    justify-content: center;
+}
+
+.imgresponsive {
+    padding-right: 25px;
+}
 }
