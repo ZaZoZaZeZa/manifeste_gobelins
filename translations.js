@@ -10,7 +10,13 @@ export const translations = {
         keyword_7: "Nos outils changent. En 60 ans,",
         keyword_8: "ils ont toujours changé.",
         keyword_9: "Gobelins enseigne à",
-        keyword_10: "les maîtriser pour s’en affranchir."
+        keyword_10: "les maîtriser pour s’en affranchir.",
+        keyword_11: "La curiosité",
+        keyword_12: "est une discipline.",
+        keyword_13: "La liberté,",
+        keyword_14: "une responsabilité.",
+        keyword_15: "La créativité",
+        keyword_16: "un mode de pensée.",
     },
     en: {
         page_title: "GOBELINS Manifesto",
@@ -23,6 +29,12 @@ export const translations = {
         keyword_7: "Our tools are changing. In 60 years,",
         keyword_8: "They have always changed.",
         keyword_9: "Gobelins teaches at",
-        keyword_10: "to master them in order to break free from them."
+        keyword_10: "to master them in order to break free from them.",
+        keyword_11: "Curiosity",
+        keyword_12: "is a discipline.",
+        keyword_13: "Liberty,",
+        keyword_14: "a responsibility.",
+        keyword_15: "Creativty",
+        keyword_16: "a way of thinking.",
     }
 }

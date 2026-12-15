@@ -157,6 +157,7 @@ body {
 .textbox2 {
     display: flex;
     justify-content: center;
+    padding-top: 56px;
 }
 
 .text2 {
@@ -165,7 +166,7 @@ body {
     color: #111;
     letter-spacing: 6px;
     margin: 0;
-    padding-top: 56px;
+    
     line-height: 125%;
 }
 
@@ -184,6 +185,46 @@ body {
 
 .highlight1 {
     background-color: #C6F432;
+}
+
+.points {
+    padding-left: 24px;
+}
+
+.pinnumber {
+    font-family: poppinsbold;
+    font-size: 72px;
+    color: #E6007E;
+    line-height: 90%;
+    padding-top: 28px;
+    margin: 0;
+}
+
+.pintext {
+    font-family: latoregular;
+    font-size: 30px;
+    color: #111;
+    line-height: 115%;
+    margin: 0;
+}
+
+.textpointspadding {
+    padding-top: 10px;
+}
+
+.boxanim {
+    width: 342px;
+    height: 243px;
+    background-color: #DDDCD7;
+    background-clip: content-box;
+}
+
+.boxanimpadding {
+    padding-top: 64px;
+}
+
+.anim1 {
+    padding-top: 48px;
 }
 
 @media (min-width: 1500px) {
@@ -238,5 +279,29 @@ body {
 
 .imgresponsive {
     padding-right: 25px;
+}
+
+.textbox2 {
+    justify-content: flex-start;
+    padding-top: 108px;
+    padding-left: 80px;
+}
+
+.text2 {
+    font-size: 48px;
+}
+
+.textbox3 {
+    padding-left: 80px;
+    padding-top: 32px;
+}
+
+.text3 {
+    font-size: 48px;
+}
+
+.text3responsive {
+    display: flex; 
+    flex-direction: row;
 }
 }
