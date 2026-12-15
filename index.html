@@ -6,10 +6,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Manifeste_Gobelins</title>
     <link rel="stylesheet" href="stylesheet.css">
+    <script src="translations.js" type="module"></script>
+    <script src="index.js" type="module"></script>
 </head>
 
 <body>
-
+    
     <header class="header"><svg width="82" height="13" viewBox="0 0 82 13" fill="none"
             xmlns="http://www.w3.org/2000/svg" class="gobelins">
             <path
@@ -17,11 +19,12 @@
                 fill="#111111" />
         </svg>
         <div class="rightheaderelements">
-            <svg width="12" height="9" viewBox="0 0 12 9" fill="none" xmlns="http://www.w3.org/2000/svg" class="langue">
-                <path
-                    d="M4.72817 0V0.888H1.09217V3.708H4.04417V4.596H1.09217V8.364H0.000171959V0H4.72817ZM10.451 8.364L8.45905 4.944H7.13905V8.364H6.04705V0H8.74705C9.37905 0 9.91105 0.108 10.343 0.324C10.783 0.54 11.111 0.832 11.327 1.2C11.543 1.568 11.651 1.988 11.651 2.46C11.651 3.036 11.483 3.544 11.147 3.984C10.819 4.424 10.323 4.716 9.65905 4.86L11.759 8.364H10.451ZM7.13905 4.068H8.74705C9.33905 4.068 9.78305 3.924 10.079 3.636C10.375 3.34 10.523 2.948 10.523 2.46C10.523 1.964 10.375 1.58 10.079 1.308C9.79105 1.036 9.34705 0.9 8.74705 0.9H7.13905V4.068Z"
-                    fill="#111111" />
-            </svg>
+            <div class="lang-switcher">
+                <button data-lang="fr">FR</button>
+                <span>/</span>
+                <button data-lang="en">EN</button>
+            </div>
+    
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 50" width="26px" height="26px" class="menu">
                 <path
                     d="M 0 7.5 L 0 12.5 L 50 12.5 L 50 7.5 Z M 0 22.5 L 0 27.5 L 50 27.5 L 50 22.5 Z M 0 37.5 L 0 42.5 L 50 42.5 L 50 37.5 Z" />
@@ -32,9 +35,9 @@
 
     <div class="panel1">
         <div class="ift">
-            <h1 class="h1">IMAGINER</h1>
-            <h1 class="h1">FABRIQUER</h1>
-            <h1 class="h1">TRANSMETTRE</h1>
+            <h1 class="h1" data-key="keyword_1">IMAGINER</h1>
+            <h1 class="h1" data-key="keyword_2">FABRIQUER</h1>
+            <h1 class="h1" data-key="keyword_3">TRANSMETTRE</h1>
         </div>
         <div class="textbox1">
             <p class="text1">À GOBELINS, on apprend à faire ce qui n'existe pas encore,</p>
@@ -53,5 +56,4 @@
     <div class="panel2"></div>
     <div class="panel3"></div>
 </body>
-
 </html>
