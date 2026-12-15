@@ -18,6 +18,11 @@
     src: url(assets/InstrumentSerif-Italic.woff2);
 }
 
+@font-face {
+    font-family: latoitalic;
+    src: url(assets/Lato-Italic.woff2);
+}
+
 body {
     background-color: #111;
     width: 100vw;
@@ -225,6 +230,58 @@ body {
 
 .anim1 {
     padding-top: 48px;
+}
+.textbox7 {
+    padding-top: 64px;
+    padding-left: 24px;
+}
+
+.text4 {
+    font-family: poppinsbold;
+    font-size: 52px;
+    margin: 0;
+    color: #C6F432;
+    line-height: 100%;
+}
+
+.pate {
+    font-family: latoregular;
+    font-size: 18px;
+    color: white;
+    line-height: 130%;
+    margin: 0;
+}
+
+.pate2 {
+    font-family: latoregular;
+    font-size: 20px;
+    color: white;
+    line-height: 115%;
+    margin: 0;
+}
+
+.patepadding1 {
+    padding-top: 54px;
+}
+
+.patepadding2 {
+    padding-top: 136px;
+}
+
+.patepadding3 {
+    padding-top: 36px;
+}
+
+.pawhighlight {
+    display: flex;
+    background-color: #C6F432;
+    display: inline;
+    color: #111;
+}
+
+.greenpaw {
+    font-family: latoitalic;
+    color: #C6F432;
 }
 
 @media (min-width: 1500px) {
