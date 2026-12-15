@@ -31,10 +31,14 @@ body {
     align-items: center;
 }
 
-.langue {
-    width: 14px;
-    height: 18px;
+.lang-switcher {
     padding-right: 16px;
+}
+
+.lang-switcher button {
+    border: none;
+    cursor: pointer;
+    background-color: transparent;
 }
 
 .menu {
