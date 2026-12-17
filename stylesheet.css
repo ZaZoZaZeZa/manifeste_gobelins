@@ -138,13 +138,34 @@ body {
 }
 
 .imgbw {
+    position: relative;
     width: 342px;
     height: 139px;
     padding-bottom: 16px;
-    filter: grayscale(1);
+    background-color: #111;
+    filter: grayscale(0);
+    background-blend-mode: luminosity;
     background-repeat: no-repeat;
     background-size: cover;
     background-clip: content-box;
+}
+
+.imgbw::after {
+    content: "";
+    position: absolute;
+    inset: 0 0 0 0;
+    background-color: #E6007E;
+    mix-blend-mode: multiply;
+    opacity: 0;
+    transition: opacity 0.4s;
+}
+
+.imgbw:hover::after {
+    opacity: 1;
+}
+
+.imgbw:hover {
+    mix-blend-mode: lighten;
 }
 
 .imgbw1 {
@@ -341,6 +362,38 @@ body {
     padding-top: 20px;
 }
 
+.anim3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.eye {
+    position: relative;
+    display: inline-block;
+    width: 150px;
+    height: 150px;
+    border: 5px solid #111;
+    border-radius: 75% 0%;
+    background-color: white;
+    transform: rotate(45deg);
+    box-shadow: inset 0 0 0 15px #C6F432;
+}
+
+.eye:after {
+    position: absolute;
+    content: " ";
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 5px solid #111;
+    background-color: #111;
+    top: 45px;
+    left: 45px;
+    transform: rotate(-45deg) translate(var(--x, 0px), var(--y, 0px));
+    box-shadow: inset 0 0 0 13px #E6007E;
+}
+
 @media (min-width: 1500px) {
 
     .panel1 {
@@ -392,7 +445,7 @@ body {
     }
 
     .imgresponsive {
-        padding-right: 25px;
+        margin-right: 25px;
     }
 
     .textbox2 {
@@ -432,7 +485,8 @@ body {
 
     .reverse {
         flex-direction: row-reverse;
-        padding-right: 74px;
+        justify-content: flex-end;
+        padding-left: 0px;
     }
 
     .textboxpadding {
@@ -465,7 +519,7 @@ body {
 
     .pate2 {
         font-size: 44px;
-        padding-left: 508px;
+        margin-left: 508px;
     }
 
     .patepadding1 {
@@ -523,5 +577,19 @@ body {
 
     .text66padding {
         padding-top: 25px;
-    }    
+    }
+
+    .eye {
+        width: 300px;
+        height: 300px;
+        box-shadow: inset 0 0 0 35px #C6F432;
+    }
+
+    .eye:after {
+        width: 100px;
+        height: 100px;
+        box-shadow: inset 0 0 0 25px #E6007E;
+        top: 95px;
+        left: 95px;
+    }
 }

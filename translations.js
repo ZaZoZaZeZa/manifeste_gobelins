@@ -11,7 +11,7 @@ export const translations = {
         keyword_8: "ils ont toujours changé.",
         keyword_9: "Gobelins enseigne à",
         keyword_10: "les maîtriser pour s’en affranchir.",
-        keyword_11: "La <spanclass=\"highlight1\">curiosité</span>",
+        keyword_11: "La <span class=\"highlight1\">curiosité</span>",
         keyword_12: "est une discipline.",
         keyword_13: "La <span class=\"highlight1\">liberté</span>,",
         keyword_14: "une responsabilité.",

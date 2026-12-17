@@ -27,3 +27,14 @@ document.addEventListener('DOMContentLoaded', () => {
 
     setLanguage(defaultLang);
 });
+
+const eye = document.querySelector('.eye');
+
+document.addEventListener('mousemove', (e) => {
+  const r = eye.getBoundingClientRect();
+  const x = (e.clientX - (r.left + r.width / 2)) / 10;
+  const y = (e.clientY - (r.top + r.height / 2)) / 10;
+
+  eye.style.setProperty('--x', `${x}px`);
+  eye.style.setProperty('--y', `${y}px`);
+});
