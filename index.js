@@ -7,7 +7,7 @@ function setLanguage(lang) {
         const translation = translations[lang][key];
 
         if (translation) {
-            element.textContent = translation;
+            element.innerHTML = translation;
         } else {
             console.log("pas de traduction trouvée pour", element )
         }
