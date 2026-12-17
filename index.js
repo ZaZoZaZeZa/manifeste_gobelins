@@ -38,3 +38,35 @@ document.addEventListener('mousemove', (e) => {
   eye.style.setProperty('--x', `${x}px`);
   eye.style.setProperty('--y', `${y}px`);
 });
+
+
+const a1 = document.querySelector(".notation");
+
+const annotation = RoughNotation.annotate(a1, {
+    type: "circle",
+    color: "#C6F432",
+    strokeWidth: 15,
+    padding: [50, 100],
+    animationDuration: 1555
+});
+
+annotation.show();
+
+const a2 = document.querySelector(".a2");
+
+const annotation2 = RoughNotation.annotate(a2, {
+    type: "underline",
+    color: "#E6007E",
+    strokeWidth: 15,
+    padding: [10, 100],
+    animationDuration: 1555
+});
+
+const observer2 = new IntersectionObserver(([entry]) => {
+    if (entry.isIntersecting) {
+        annotation2.show();
+        observer2.disconnect();
+    }
+}, { threshold: 0.8 });
+
+observer2.observe(a2);
