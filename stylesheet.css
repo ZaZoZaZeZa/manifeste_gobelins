@@ -141,13 +141,15 @@ body {
     position: relative;
     width: 342px;
     height: 139px;
-    padding-bottom: 16px;
+    margin-bottom: 16px;
     background-color: #111;
     filter: grayscale(0);
     background-blend-mode: luminosity;
     background-repeat: no-repeat;
     background-size: cover;
     background-clip: content-box;
+    background-position: center;
+    transition: 0.5s;
 }
 
 .imgbw::after {
@@ -157,7 +159,7 @@ body {
     background-color: #E6007E;
     mix-blend-mode: multiply;
     opacity: 0;
-    transition: opacity 0.4s;
+    transition: 0.5s;
 }
 
 .imgbw:hover::after {
@@ -166,6 +168,7 @@ body {
 
 .imgbw:hover {
     mix-blend-mode: lighten;
+    transform: scale(99%);
 }
 
 .imgbw1 {
@@ -246,14 +249,19 @@ body {
     height: 243px;
     background-color: #DDDCD7;
     background-clip: content-box;
+    transition: all 0.5s;
+}
+
+.boxanim:hover {
+    box-shadow: inset 0 0 0 7px #E6007E;
 }
 
 .boxanimpadding {
-    padding-top: 64px;
+    margin-top: 64px;
 }
 
 .anim1 {
-    padding-top: 48px;
+    margin-top: 48px;
 }
 
 .textbox7 {
@@ -373,7 +381,7 @@ body {
     display: inline-block;
     width: 150px;
     height: 150px;
-    border: 5px solid #111;
+    border: 3px solid #111;
     border-radius: 75% 0%;
     background-color: white;
     transform: rotate(45deg);
@@ -386,12 +394,174 @@ body {
     width: 50px;
     height: 50px;
     border-radius: 50%;
-    border: 5px solid #111;
+    border: 3px solid #111;
     background-color: #111;
     top: 45px;
     left: 45px;
     transform: rotate(-45deg) translate(var(--x, 0px), var(--y, 0px));
     box-shadow: inset 0 0 0 13px #E6007E;
+}
+
+.anim2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.cerfvolant {
+    position: relative;
+    width: 200px;
+    height: 200px;
+    bottom: 100px;
+    left: 210px;
+    transform: rotate(25deg);
+    z-index: 40;
+    transform-origin: center bottom;
+    animation-name: cerfvolant;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+}
+
+@keyframes cerfvolant {
+    0% {
+        transform: translate(0, 0) rotate(25deg);
+    }
+
+    15% {
+        transform: translate(5px, -10px) rotate(38deg);
+    }
+
+    35% {
+        transform: translate(0px, -5px) rotate(30deg);
+    }
+
+    55% {
+        transform: translate(-5px, -15px) rotate(12deg);
+    }
+
+    75% {
+        transform: translate(0px, -5px) rotate(22deg);
+    }
+
+    85% {
+        transform: translate(-5px, -10px) rotate(14deg);
+    }
+
+    100% {
+        transform: translate(0, 0) rotate(25deg);
+    }
+}
+
+.cerfvolant2 {
+    transform-origin: center bottom;
+    animation-name: cerfvolant2;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+    animation-direction: alternate;
+}
+
+@keyframes cerfvolant2 {
+    from {
+        transform: rotate(-2deg);
+    }
+
+    to {
+        transform: rotate(2deg);
+    }
+}
+
+.wave {
+    position: relative;
+    width: 200px;
+    height: 200px;
+    right: 90px;
+    top: 100px;
+    z-index: 30;
+    transform-origin: top right;
+    animation-name: wave;
+    animation-duration: 6s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+    a
+}
+
+@keyframes wave {
+    0% {
+        transform: translate(0, 0) rotate(0deg) rotateY(0);
+    }
+
+    15% {
+        transform: translate(5px, -10px) rotate(10deg);
+    }
+
+    35% {
+        transform: translate(0px, -5px) rotate(0deg) rotateY(50deg);
+    }
+
+    55% {
+        transform: translate(-5px, -15px) rotate(-10deg);
+    }
+
+    75% {
+        transform: translate(0px, -5px) rotate(0deg) rotateY(-50deg);
+    }
+
+    85% {
+        transform: translate(-5px, -10px) rotate(-5deg);
+    }
+
+    100% {
+        transform: translate(0, 0) rotate(0deg) rotateY(0);
+    }
+}
+
+.virevolant {
+    position: relative;
+    width: 150px;
+    height: 150px;
+    z-index: 29;
+    transform: rotate(115deg);
+    right: 260px;
+    bottom: -25px;
+    animation-name: virevollant;
+    animation-iteration-count: infinite;
+    animation-duration: 5.5s;
+    animation-timing-function: ease-in-out;
+    -o-animation-direction: alternate;
+}
+
+@keyframes virevollant {
+    
+    0% {
+        transform: translate(0, 0) rotate(115deg) rotateY(0);
+    }
+
+    15% {
+        transform: translate(5px, -10px) rotate(135deg);
+    }
+
+    35% {
+        transform: translate(0px, -5px) rotate(115deg) rotateY(50deg);
+    }
+
+    55% {
+        transform: translate(-5px, -15px) rotate(105deg);
+    }
+
+    75% {
+        transform: translate(0px, -5px) rotate(115deg) rotateY(-50deg);
+    }
+
+    85% {
+        transform: translate(-5px, -10px) rotate(100deg);
+    }
+
+    100% {
+        transform: translate(0, 0) rotate(115deg) rotateY(0);
+    }
 }
 
 @media (min-width: 1500px) {
@@ -456,6 +626,7 @@ body {
 
     .text2 {
         font-size: 48px;
+        letter-spacing: 13px;
     }
 
     .textbox3 {
@@ -475,6 +646,10 @@ body {
     .boxanim {
         width: 620px;
         height: 440px;
+    }
+
+    .boxanim:hover {
+        box-shadow: inset 0 0 0 15px #E6007E;
     }
 
     .undeuxtrois {
@@ -583,6 +758,7 @@ body {
         width: 300px;
         height: 300px;
         box-shadow: inset 0 0 0 35px #C6F432;
+        border: 5px solid #111;
     }
 
     .eye:after {
@@ -591,5 +767,6 @@ body {
         box-shadow: inset 0 0 0 25px #E6007E;
         top: 95px;
         left: 95px;
+        border: 5px solid #111;
     }
 }

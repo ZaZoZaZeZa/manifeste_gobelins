@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Calque_1" data-name="Calque 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 355.34 462.52">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #c2d22a;
+      }
+
+      .cls-1, .cls-2, .cls-3 {
+        stroke: #1d1d1b;
+        stroke-miterlimit: 10;
+        stroke-width: 5px;
+      }
+
+      .cls-2 {
+        fill: #e5087e;
+      }
+
+      .cls-3 {
+        fill: none;
+      }
+    </style>
+  </defs>
+  <path class="cls-3" d="M.56,2.44s183.68,42.18,204.87,118.47c21.19,76.29-14.13,130.14,11.48,198.35,25.61,68.21,113.91,97.83,127.16,131.04"/>
+  <polygon class="cls-1" points="125.13 46.3 187.93 46.3 156.53 101.58 125.13 46.3"/>
+  <polygon class="cls-2" points="206.11 124.18 248.98 170.83 187.8 185.24 206.11 124.18"/>
+  <polygon class="cls-1" points="208.05 240.57 236.94 297.25 174.2 294.34 208.05 240.57"/>
+  <polygon class="cls-2" points="216.64 322.86 269.82 356.81 214.29 386.64 216.64 322.86"/>
+  <polygon class="cls-1" points="288.2 400.79 350.94 403.69 317.09 457.46 288.2 400.79"/>
+</svg>
