@@ -57,7 +57,7 @@ const a2 = document.querySelector(".a2");
 const annotation2 = RoughNotation.annotate(a2, {
     type: "underline",
     color: "#E6007E",
-    strokeWidth: 15,
+    strokeWidth: 20,
     padding: [10, 100],
     animationDuration: 1555
 });
