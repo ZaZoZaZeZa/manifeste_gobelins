@@ -46,7 +46,7 @@ const annotation = RoughNotation.annotate(a1, {
     type: "circle",
     color: "#C6F432",
     strokeWidth: 15,
-    padding: [50, 100],
+    padding: [45, 100],
     animationDuration: 1555
 });
 
